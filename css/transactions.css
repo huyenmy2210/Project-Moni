@@ -7,14 +7,15 @@
 }
 
 .transactions-shell .search-box {
-  width: min(344px, 31vw);
-  height: 46px;
+  width: min(404px, 30vw);
+  height: 52px;
 }
 
 .transactions-shell .search-box .ui-icon {
-  width: 19px;
-  height: 19px;
+  width: 22px;
+  height: 22px;
 }
+
 
 .transactions-content {
   width: 100%;
